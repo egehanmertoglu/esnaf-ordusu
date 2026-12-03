@@ -7,5 +7,5 @@ Automation that turns a local-business JSON record (name, category, phone, addre
     python3 build.py isletmeler/*.json  # -> demos/<slug>/index.html
     python3 toplu.py                    # batch from hedefler.csv
 
-hedefler.csv columns: ad,kat,puan,tel,mobil,adres,saat,maps,ilk30
+hedefler.csv columns: ad,kat,puan,tel,mobil,adres,saat,maps,ilk30 (fake sample: cp hedefler.example.csv hedefler.csv)
 Templates: sablon/ (tokens.css, base.css, style.css).
