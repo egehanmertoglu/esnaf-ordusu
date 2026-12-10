@@ -1,4 +1,4 @@
-"""hedefler.csv (ilk30) -> isletmeler/<slug>.json + ~/Desktop/Esnaf-Demolar/<grup>/<ad>/index.html + genel bakış.
+"""hedefler.csv (ilk30) -> isletmeler/<slug>.json + ~/Desktop/Web-Esnaf-Demolari/<grup>/<ad>/index.html + genel bakış.
 Kullanım: python3 toplu.py   (yeni aday eklenince tekrar çalıştır)"""
 import csv, json, re, html, shutil
 from pathlib import Path

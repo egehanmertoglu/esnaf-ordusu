@@ -1,4 +1,4 @@
-"""~/Desktop/Premium-Demolar/index.html: premium demoların genel bakış sayfası. Kullanım: python3 premium_genel.py"""
+"""~/Desktop/Web-Premium-Demolar/index.html: premium demoların genel bakış sayfası. Kullanım: python3 premium_genel.py"""
 import html
 from pathlib import Path
 from urllib.parse import quote
